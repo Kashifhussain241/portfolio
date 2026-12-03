@@ -109,7 +109,7 @@ export const projects = [
       { name: 'HTML5', icon: icon('html5/html5-original.svg') },
       { name: 'CSS3', icon: icon('css3/css3-original.svg') },
     ],
-    repo: '',
+    repo: 'https://github.com/Kashifhussain241/portfolio',
     live: '',
   },
 ];
