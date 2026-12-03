@@ -17,7 +17,7 @@ export const profile = {
     'I build modern web applications, backend systems, REST APIs and database-driven software. I enjoy turning real requirements into clean, maintainable solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.',
   github: 'Kashifhussain241',
   linkedin: 'https://www.linkedin.com/in/kashif-hussain-8b131a299/',
-  email: '', // add your professional email, e.g. 'name@example.com'
+  email: 'kashif.com.pk123@gmail.com',
   resume: '', // add a link or a file path such as './Kashif-Hussain-CV.pdf'
   openToWork: 'Open to junior and entry-level full-stack roles, including remote opportunities.',
 };
